@@ -1,0 +1,18 @@
+# Dataset root directory
+path: "C:/Users/Vaishnavi/yoloobjdet/archive/vehicle dataset"
+
+# Training and validation image directories (relative to 'path')
+train: train/images
+val: valid/images
+
+# Number of classes
+nc: 6
+
+# Class names
+names:
+  - car
+  - threewheel
+  - bus
+  - truck
+  - motorbike
+  - van

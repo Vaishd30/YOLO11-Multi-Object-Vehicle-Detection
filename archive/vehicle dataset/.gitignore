@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+venv/
+.env/
+
+# YOLO outputs
+runs/
+YOLO11_Project/
+
+# Model weights (remove this line if you want to upload best.pt)
+*.pt
+*.pth
+
+# Dataset
+dataset/train/
+dataset/valid/
+dataset/test/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db

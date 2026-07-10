@@ -1,0 +1,24 @@
+# Virtual environment
+yoloobj/
+venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# YOLO outputs
+runs/
+YOLO11_Project/
+
+# Dataset
+train/
+valid/
+test/
+
+# Model weights (remove if you want to upload best.pt)
+*.pt
+*.pth
+
+# IDE
+.vscode/
+.idea/
